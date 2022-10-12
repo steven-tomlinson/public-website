@@ -1,0 +1,18 @@
+/* screen - transparency */
+
+.transparency {
+  align-items: flex-start;
+  background-color: var(--eerie-black);
+  border: 1px none;
+  display: flex;
+  height: 566px;
+  padding: 59px 54px;
+  width: 614px;
+}
+
+.transparency .group-13 {
+  height: 408px;
+  margin-left: 16px;
+  margin-top: 40px;
+  width: 490px;
+}
