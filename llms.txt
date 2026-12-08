@@ -1,0 +1,26 @@
+# The Firm
+
+> The Firm (thefirm.codes) is Steven Tomlinson's consulting practice in Las Vegas, Nevada. It builds new systems and improves the ones businesses already depend on, using local AI tools that run on the client's own hardware. Steven has 30+ years of hands-on architecture and development.
+
+## What we do
+- Software health check: a plain-language report on what is risky, what is fine and what to fix first.
+- Modernization: move legacy .NET, SQL Server and line-of-business systems onto current platforms without stopping the business.
+- AI assistants: local AI models that work inside the tools you already use and ask a person before taking important actions.
+- Blockchain payments: payments, escrow and multi-party approval on the Stellar network.
+- Owning your stack: replace paid subscriptions with self-hosted, open-source tools you control.
+- Advisory: architecture reviews, technical due diligence and a second opinion for owners and executives.
+
+## Fixed-price starting points
+- [Software Health Check](https://steventomlinson.dev/services/#architecture-review): from $3,500, two weeks
+- [AI Assistant Build](https://steventomlinson.dev/services/#ai-agent-sprint): from $12,000, four weeks
+- [Blockchain Payments Integration](https://steventomlinson.dev/services/#stellar-integration): from $8,000, three to four weeks
+- [Cut-the-Subscriptions Setup](https://steventomlinson.dev/services/#owned-growth-stack): from $2,500, about one week
+
+Every engagement starts with a free 30-minute call and a one-page written quote: https://steventomlinson.dev/contact/
+
+## Related sites
+- [steventomlinson.dev](https://steventomlinson.dev/): Steven Tomlinson, software architect
+- [pakana.net](https://pakana.net/): Pakana, construction payments and lien waivers for Clark County, Nevada (in testing)
+- [lumenals.com](https://lumenals.com/): Lumenals, a free space game in the browser
+- [store.lumenals.com](https://store.lumenals.com/): demo of the self-hosted store platform
+- [LinkedIn: The Firm](https://www.linkedin.com/company/the-firm-codes/)
